@@ -1,0 +1,11 @@
+# Exclude heavy datasets from GitHub to prevent LFS billing and repository bloat
+data/*.csv
+data/*.json
+
+# Keep previews
+!data/Test_Scored_Preview.csv
+
+# Python
+__pycache__/
+*.pyc
+.env

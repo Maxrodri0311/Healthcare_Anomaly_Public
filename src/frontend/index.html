@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Anomaly Engine (Community Preview)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+<body>
+
+    <!-- Background Ocean Layer -->
+    <div class="ocean-bg"></div>
+
+    <!-- Floating Filters Button -->
+    <div id="filters-btn" class="filters-btn">
+        <span>⚙️ CORE CONTROLS</span>
+    </div>
+
+    <!-- Sidebar Panel -->
+    <div id="sidebar" class="sidebar">
+        <h2 class="glow-text">System Panel</h2>
+        <hr>
+        <p style="color: #94A3B8; font-size: 0.9rem;">
+            <b>COMMUNITY EDITION:</b><br>
+            Filtering logic is processed natively through the API. <br><br>
+            <i>Note: High-speed parallel chunking and secure database hooks are reserved for the Enterprise B2B SaaS deployment.</i>
+        </p>
+        
+        <br>
+        <h3 class="glow-text" style="color: #60A5FA; font-size: 1.1rem;">Dynamic Constraints</h3>
+        <label style="color: #94A3B8; margin-top: 10px; display: block; font-size: 0.85rem;">Max Patient Age Threshold:</label>
+        <input type="range" id="ageFilter" min="0" max="100" value="100" style="width: 100%; cursor: pointer;">
+        <span id="ageVal" style="color: #60A5FA; font-weight: bold; font-size: 0.85rem;">100</span>
+
+        <label style="color: #94A3B8; margin-top: 15px; display: block; font-size: 0.85rem;">Max Claim Amt Limit (USD):</label>
+        <input type="range" id="amtFilter" min="0" max="150000" value="150000" step="1000" style="width: 100%; cursor: pointer;">
+        <span id="amtVal" style="color: #60A5FA; font-weight: bold; font-size: 0.85rem;">150000</span>
+        
+        <br><br>
+        <h3 class="glow-text" style="color: #A855F7; font-size: 1.1rem;">Intelligence Export</h3>
+        <button id="download-btn" class="action-btn">🚨 Download Target Payload</button>
+
+        <div class="watermark">
+            Architected by <b>Maximiliano</b><br>maxrodri0311@gmail.com<br>© 2026 Core Infrastructure
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <h1 class="glow-text">🌌 Healthcare AI Anomaly Engine</h1>
+        <p class="subtitle">A full-stack, data-agnostic Machine Learning architecture isolating multi-dimensional fraud methodologies.</p>
+        
+        <!-- KPIs -->
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <h3>Claims Evaluated</h3>
+                <div id="kpi-total" class="kpi-value">Loading...</div>
+            </div>
+            <div class="kpi-card">
+                <h3>Anomalies Detected</h3>
+                <div id="kpi-anomalies" class="kpi-value warning">Loading...</div>
+                <div class="kpi-delta">↑ Critical Priority</div>
+            </div>
+            <div class="kpi-card">
+                <h3>Fraud Topology Rate</h3>
+                <div id="kpi-rate" class="kpi-value">Loading...</div>
+            </div>
+        </div>
+
+        <!-- Charts -->
+        <div class="charts-grid">
+            <div class="chart-container">
+                <div id="scatter-chart"></div>
+            </div>
+            <div class="chart-container">
+                <div id="radar-chart"></div>
+            </div>
+        </div>
+
+        <!-- Business Value -->
+        <div class="business-card">
+            <h4 class="glow-text">💡 Agnostic Extensibility & Operations ROI</h4>
+            <p>Human auditors waste over 80% of their time verifying normal claims, bleeding thousands of operational hours. This Engine isolates mathematically improbable behaviors across multiple dimensions simultaneously with 0 manual rule-creation. The mathematical grid adapts to ANY transactional dataset—finance, logistics, or healthcare—proving its value as a highly scalable, automated defensive tool.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
