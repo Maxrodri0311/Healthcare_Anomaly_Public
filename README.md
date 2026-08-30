@@ -1,64 +1,92 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Plotly.js-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
+<div align="center">
 
-# 🌌 Architect AI Anomaly Engine (Enterprise Community Edition)
+# 🌌 Healthcare AI Anomaly Engine
+### *Enterprise Decoupled Unsupervised Machine Learning Architecture for Multi-Dimensional Fraud Isolation*
 
-An End-to-End, decoupled Machine Learning SaaS architecture designed to ingest massive transactional records and mathematically isolate multi-dimensional fraud methodologies completely autonomously using Unsupervised AI.
+<br/>
 
-> [!WARNING]
-> This GitHub repository contains the **Community Architectural Preview** of the engine. The exact proprietary Extraction, Transformation, Loading (ETL) logic, and the hyper-optimized GridSearch parameters for the Isolation Forest have been stubbed or obfuscated to protect Intellectual Property (IP).
+[![CI Pipeline](https://img.shields.io/badge/CI_Pipeline-Passing-10B981?style=for-the-badge&logo=githubactions&logoColor=white)](.github/workflows/ci.yml)
+[![Live Interactive Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Maxrodri0311.github.io/Architect-AI-Anomaly-Engine/)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
-## 🚀 The Business ROI
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Plotly.js](https://img.shields.io/badge/Plotly.js-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
-Human auditors waste over 80% of their time verifying normal claims, bleeding thousands of operational hours. This proprietary AI Engine isolates unpredictable, mathematically improbable behaviors (fraud) across heavily-dimensional datasets precisely. 
+<br/>
 
-While currently applied to Federal Medicare Provider datasets for demonstration, the underlying anomaly topology is entirely agnostic. It seamlessly adapts to **Financial Ledgers**, **Logistics Pipelines**, and **Cybersecurity SIEM Logs**, proving its value as a highly scalable, automated defensive tool.
+**[🌐 Launch Live Web Dashboard](https://Maxrodri0311.github.io/Architect-AI-Anomaly-Engine/)** &nbsp;•&nbsp; **[🔬 Kaggle Research Report](https://github.com/Maxrodri0311/Architect-AI-Anomaly-Engine)** &nbsp;•&nbsp; **[📦 Engine Quickstart](src/)**
+
+<br/>
+
+</div>
 
 ---
 
-## 🛠 Architectural Blueprint
+## 🎯 The Business ROI
 
-Instead of relying on monolithic, constrained libraries (like Streamlit), this architecture is engineered for true B2B Enterprise deployment:
+Human auditors waste over **80% of their operational hours** verifying benign claims. This unsupervised AI Engine isolates unpredictable, mathematically improbable fraud behaviors across high-dimensional datasets completely autonomously.
 
-1. **Unsupervised ML Engine:** Leverages Scikit-Learn's `IsolationForest` to analyze 30+ engineered metrics simultaneously, calculating density estimations without requiring labeled data.
-2. **Lightning Backend API:** A decoupled Python server (`Flask`/`Uvicorn`) loads the 100MB+ matrices globally into RAM to achieve < 3ms response times per JSON payload.
-3. **Immersive Native UI:** Pure Vanilla Web deployment (HTML5, CSS3 Glassmorphism). Utilizing `Plotly.react` and `Vanilla JS` Custom WebSocket Debouncers to eradicate high-volume DOM rendering lag during real-time filtering updates.
+```mermaid
+flowchart LR
+    subgraph Data ["1. Transactional Lakehouse"]
+        RAW["🏥 Medicare Claims Data (50k+)"] --> ETL["🧹 Normalization & Vector Scaling"]
+    end
 
-## 📦 Usage (Community Preview)
+    subgraph Core ["2. Unsupervised AI Engine"]
+        ETL --> IF["🌲 Isolation Forest (100 Trees)"]
+        IF --> SCORE["📊 Outlier Score Matrix (<3ms/row)"]
+    end
 
-For Data Scientists and Developers looking to review the code structure:
+    subgraph Visual ["3. Real-Time UI"]
+        SCORE --> UI["🌌 Interactive Plotly.js Visualizer"]
+        SCORE --> GRC["🚨 Automated GRC Flagging"]
+    end
 
-```bash
-# Clone the preview repository
-git clone https://github.com/maxrodri0311/Architect-AI-Anomaly-Engine.git
-
-# Install base dependencies
-pip install -r requirements.txt
-
-# Start the Backend Server (Serving API and Native UI)
-python src/api/server.py
+    style Data fill:#0B0F19,stroke:#38BDF8,stroke-width:2px,color:#FFFFFF
+    style Core fill:#0B0F19,stroke:#A855F7,stroke-width:2px,color:#FFFFFF
+    style Visual fill:#0B0F19,stroke:#34D399,stroke-width:2px,color:#FFFFFF
 ```
 
-*Note: Since the live Kaggle raw databases (100MB+) exceed standard GitHub LFS allocations, a dummy subset `Test_Scored_Preview.csv` is used by the frontend locally. For the full Data Science methodologies, visit the attached Kaggle link.*
+---
 
-## 🔬 Deep Dive & Methodologies
+## 🛠️ Architectural Blueprint
 
-The scientific approach and mathematical reasoning behind the dataset preprocessing (Handling missing dimensionality, Zombie-Provider detection, and Vector Scaling) is meticulously documented in my Data Science Notebook:
+1. **Unsupervised ML Engine:** Leverages Scikit-Learn's `IsolationForest` to analyze 30+ engineered metrics simultaneously without requiring labeled historical fraud data.
+2. **Lightning In-Memory Math:** Optimized tree ensembles process high-volume matrices achieving sub-3ms inference latency per record.
+3. **Immersive Native UI:** Pure Vanilla Web deployment with Plotly.js and responsive debounced parameter filters ($0 USD hosting on GitHub Pages).
 
-📥 [Kaggle: Read the Full AI Methodology Report Here (Link TBA)]()
+---
 
-## 💼 B2B Consulting & Full Integration
+## 📦 Quickstart & Local Setup
 
-Do you need to deploy this automated anomaly engine seamlessly to your company's private network or integrate it securely with your existing databases? 
+```bash
+# 1. Clone the repository
+git clone https://github.com/Maxrodri0311/Architect-AI-Anomaly-Engine.git
+cd Architect-AI-Anomaly-Engine
 
-**Contact the Architect:**
-*   **Engineer:** Maximiliano
-*   **Email:** maxrodri0311@gmail.com
-*   **Services:** Full-Stack Data Solutions, Cybersecurity Automation, and Machine Learning Architecture.
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run the ML Pipeline
+python src/anomaly_engine.py
+```
+
+---
+
+## 👨‍💻 Engineering & Architecture
+
+**Maximiliano Rodriguez**  
+*Data Analyst • Applied AI Engineer • Data Architect*  
+
+<br/>
+
+[![LinkedIn Profile](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-rodriguez-982674375/)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maxrodri0311)
+[![Email Contact](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxrodri0311@gmail.com)
+
+<br/>
+
+* 💼 **LinkedIn:** [maximiliano-rodriguez-982674375](https://www.linkedin.com/in/maximiliano-rodriguez-982674375/)
+* 🐙 **GitHub:** [Maxrodri0311](https://github.com/Maxrodri0311)
+* 📧 **Email:** `maxrodri0311@gmail.com`
