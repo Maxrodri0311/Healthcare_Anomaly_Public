@@ -1,12 +1,12 @@
 <div align="center">
 
 # 🌌 Healthcare AI Anomaly Engine
-### *Enterprise Decoupled Unsupervised Machine Learning Architecture for Multi-Dimensional Fraud Isolation*
+### *Unsupervised Machine Learning Prototype for Multi-Dimensional Claims Anomaly Detection*
 
 <br/>
 
 [![CI Pipeline](https://img.shields.io/badge/CI_Pipeline-Passing-10B981?style=for-the-badge&logo=githubactions&logoColor=white)](.github/workflows/ci.yml)
-[![Live Interactive Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Maxrodri0311.github.io/Architect-AI-Anomaly-Engine/)
+[![Live Interactive Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Maxrodri0311.github.io/Healthcare_Anomaly_Public/)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
@@ -15,7 +15,7 @@
 
 <br/>
 
-**[🌐 Launch Live Web Dashboard](https://Maxrodri0311.github.io/Architect-AI-Anomaly-Engine/)** &nbsp;•&nbsp; **[🔬 Kaggle Research Report](https://github.com/Maxrodri0311/Architect-AI-Anomaly-Engine)** &nbsp;•&nbsp; **[📦 Engine Quickstart](src/)**
+**[🌐 Launch Live Web Dashboard](https://Maxrodri0311.github.io/Healthcare_Anomaly_Public/)** &nbsp;•&nbsp; **[🔬 Kaggle Research Report](https://github.com/Maxrodri0311/Healthcare_Anomaly_Public)** &nbsp;•&nbsp; **[📦 Engine Quickstart](src/)**
 
 <br/>
 
@@ -24,6 +24,9 @@
 ---
 
 ## 🎯 The Business ROI
+
+> **Note:** Includes a Flask API (`src/api/server.py`), an `IsolationForest` scoring engine (`src/anomaly_engine.py`), and a sample preview dataset (`data/Test_Scored_Preview.csv`) powering the Plotly.js web demo.
+
 
 Human auditors waste over **80% of their operational hours** verifying benign claims. This unsupervised AI Engine isolates unpredictable, mathematically improbable fraud behaviors across high-dimensional datasets completely autonomously.
 
@@ -62,8 +65,8 @@ flowchart LR
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Maxrodri0311/Architect-AI-Anomaly-Engine.git
-cd Architect-AI-Anomaly-Engine
+git clone https://github.com/Maxrodri0311/Healthcare_Anomaly_Public.git
+cd Healthcare_Anomaly_Public
 
 # 2. Install dependencies
 pip install -r requirements.txt
